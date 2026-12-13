@@ -4,6 +4,6 @@
   "private": true,
   "main": "index",
   "dependencies": {
-    "uuid": "3.4.0"
+    "uuid": "14.0.0"
   }
 }
